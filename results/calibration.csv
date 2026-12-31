@@ -1,0 +1,5 @@
+model,accuracy,log_loss,brier,ece,mean_confidence,variant,temperature,fit_seconds
+naive bayes,0.7845,2.6084,0.378,0.1682,0.9522,raw,1.0,0.0
+naive bayes,0.7845,0.961,0.3545,0.1112,0.7168,temperature-scaled,6.96,0.0
+logistic regression,0.8023,1.2743,0.5017,0.4095,0.3928,raw,1.0,4.1
+logistic regression,0.8023,0.7382,0.2956,0.0478,0.826,temperature-scaled,0.307,4.1
